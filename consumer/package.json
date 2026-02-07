@@ -1,0 +1,10 @@
+{
+  "name": "activity-consumer",
+  "version": "1.0.0",
+  "main": "src/worker.js",
+  "scripts": { "start": "node src/worker.js" },
+  "dependencies": {
+    "amqplib": "^0.10.3",
+    "mongoose": "^8.1.1"
+  }
+}
